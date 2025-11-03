@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <title>Tela de Login</title>
+
+  <style>
+    /* Define a altura do HTML e do Body para 100% */
+    html, body {
+      height: 100%;
+    }
+
+    /* Configura o body para usar Flexbox e centralizar o conteúdo */
+    body {
+      display: flex;
+      align-items: center;     /* Alinha verticalmente */
+      justify-content: center; /* Alinha horizontalmente */
+      padding-top: 40px;
+      padding-bottom: 40px;
+      background-color: #f8f9fa; /* Cor de fundo leve */
+    }
+
+    /* Define a largura máxima do formulário */
+    .form-signin {
+      max-width: 400px;
+      width: 100%;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body class="text-center">
+  
+  <main class="form-signin">
+    
+    <div class="card shadow border-0">
+      <div class="card-body p-4 p-md-5">
+        
+        <form>
+          <h1 class="h3 mb-4 fw-normal">Faça seu Login</h1>
+    
+          <div class="form-floating mb-3">
+            <input type="email" class="form-control" id="floatingInput" placeholder="nome@exemplo.com" required>
+            <label for="floatingInput">Endereço de email</label>
+          </div>
+          
+          <div class="form-floating mb-3">
+            <input type="password" class="form-control" id="floatingPassword" placeholder="Senha" required>
+            <label for="floatingPassword">Senha</label>
+          </div>
+    
+          <div class="form-check text-start my-3">
+            <input class="form-check-input" type="checkbox" value="remember-me" id="flexCheckDefault">
+            <label class="form-check-label" for="flexCheckDefault">
+              Lembrar de mim
+            </label>
+          </div>
+          
+          <button class="btn btn-primary w-100 py-2" type="submit">Entrar</button>
+          
+          <div class="text-center mt-3">
+             <a href="#" class="text-decoration-none">Esqueceu a senha?</a>
+          </div>
+
+          <hr class="my-4">
+
+          <div class="text-center">
+            <p class="mb-0">Não tem uma conta?</p>
+            <a href="#" class="btn btn-outline-success mt-2">Crie uma conta nova</a>
+          </div>
+
+        </form>
+      </div>
+    </div>
+    
+    <p class="mt-4 mb-3 text-body-secondary">&copy; 2024–2025</p>
+  </main>
+</body>
+</html>
